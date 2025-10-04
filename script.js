@@ -5,8 +5,8 @@ function getRandomInt(max) {
 
 function getComputerChoice() {
 
-    let choice = getRandomInt(3);
-    switch (choice) {
+    let computerChoice = getRandomInt(3);
+    switch (computerChoice) {
         case 0:
             return 'rock';
         case 1:
@@ -14,4 +14,9 @@ function getComputerChoice() {
         case 2:
             return 'scissors';
     }
+}
+
+function getHumanChoice() {
+    let humanChoice = prompt('Choose: rock, paper, or scissors');
+    return humanChoice;
 }

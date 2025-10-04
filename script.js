@@ -76,11 +76,23 @@ function playGame() {
     }
 
     for (let i = 0; i < 5; i++) {
-        let humanSelection = getHumanChoice().toUpperCase();
-        let computerSelection = getComputerChoice.toUpperCase();
-
+        let human = getHumanChoice();
+        let humanSelection = human.toLowerCase();
+        let computer = getComputerChoice();
+        let computerSelection = computer.toLowerCase();
         playRound(humanSelection, computerSelection);
         console.log('Score: Human: ' + humanScore + ' Computer: ' + computerScore);
+    }
+
+    console.log('-------------------------------------');
+    if (humanScore > computerScore) {
+        console.log('Human Wins The Game');
+    }
+    else if (humanScore < computerScore) {
+        console.log('Computer Wins The Game');
+    }
+    else {
+        console.log("Nobody Win It's A Tie");
     }
 
 }

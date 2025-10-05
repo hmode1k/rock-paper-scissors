@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: black;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 8px;
+}
+
+button {
+    cursor: pointer;
+    padding: .2rem;
+    color: white;
+    background-color: black;
+    border: 1px solid silver;
+    border-radius: 4px;
+}
